@@ -1,19 +1,5 @@
-### Olá. Eu sou o Juan.
+# praise-null
 
-Atuei em infraestrutura de TI e atualmente construo arquiteturas de software e sistemas orientados a performance.
+Profissional de infraestrutura e suporte de TI, em formação em Engenharia de Software.
 
----
-
-### Stack de Operação
-
-*   **Linguagens & Lógica:** .
-*   **Infraestrutura & Redes:** Linux, Docker, Cloudflare, Redes TCP/IP, Automação de Sistemas.
-*   **Arquitetura:** .
-
----
-
-### Métricas de Impacto
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?show_icons=true&theme=transparent&hide_border=true&count_private=true" alt="GitHub Stats" />
-</p>
+Este espaço reúne meus estudos, experimentos e projetos de desenvolvimento.
